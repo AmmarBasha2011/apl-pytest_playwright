@@ -1,20 +1,20 @@
 {
-  "name": "pytest_playwright",
-  "package": "pytest-playwright",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_playwright — مكتبة pytest_playwright للغة APL للغة APL",
-  "description": "مكتبة pytest_playwright للغة APL. كلمات عربية للغة APL تلف حزمة pytest_playwright.",
-  "entry": "pytest_playwright_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-playwright"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_playwright"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_playwright"
+ "name": "pytest_playwright",
+ "package": "pytest-playwright",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_playwright للغة APL",
+ "description": "مكتبة pytest_playwright للغة APL. كلمات عربية للغة APL تلف حزمة pytest_playwright.",
+ "entry": "pytest_playwright_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-playwright"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_playwright"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_playwright"
 }
